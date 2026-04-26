@@ -170,6 +170,10 @@ Scorpions é uma banda de rock originária de Hanôver, Alemanha fundada em 1965
    ```bash
    pip install requests
    ```
+2. Execute o ambiente virtual `.venv`:
+   ```bash
+   source .venv/bin/activate
+   ```
 
 3. Execute o programa:
    ```bash
