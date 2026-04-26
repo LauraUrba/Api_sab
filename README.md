@@ -165,17 +165,18 @@ Scorpions é uma banda de rock originária de Hanôver, Alemanha fundada em 1965
    ```bash
    python --version
    ```
-
-2. Instale a biblioteca `requests`:
-   ```bash
-   pip install requests
-   ```
+   
 2. Execute o ambiente virtual `.venv`:
    ```bash
    source .venv/bin/activate
    ```
 
-3. Execute o programa:
+3. Instale a biblioteca `requests`:
+   ```bash
+   pip install requests
+   ```
+
+4. Execute o programa:
    ```bash
    python main.py
    ```
